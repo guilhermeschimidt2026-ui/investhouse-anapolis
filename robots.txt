@@ -38,4 +38,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://guilhermeschimidt2026-ui.github.io/investhouse-anapolis/
+Sitemap: https://guilhermeschimidt2026-ui.github.io/investhouse-anapolis/sitemap.xml
